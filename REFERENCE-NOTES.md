@@ -1,0 +1,4 @@
+# Reference inspection notes (2026-12-27)
+Source inspected: https://nustargame.com/games (generic layout patterns only; no artwork, logos, or copy reproduced).
+Observed structure: top account/deposit bar, announcement ticker, promo tabs (cashback/return/promo games) above category tabs (Hot, Slots, Casino, Poker, Arcade, Bingo, Sports), then a dense 3-column game grid where each tile = full-bleed themed artwork + provider badge bottom-left (JILI/PG/5G/FC/OP/YB/MW/JDB) + favourite heart bottom-right + game name below tile. Bottom tab bar: Home, Rewards/Promos, Games, News, Account.
+Applied to Rvision in original form: lobby tiles already use themed artwork + provider + favourite; upgrades add cashback-style ribbon ONLY where our real promotions support it (deposit match exists), keep our own artwork/branding, and upgrade in-game symbols to illustrated themed tiles per game title.
